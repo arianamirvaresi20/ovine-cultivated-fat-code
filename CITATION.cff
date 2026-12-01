@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite this software release and the associated manuscript when published."
+title: "Ovine cultivated fat: figure analysis and serum-free media optimization code"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Amirvaresi
+    given-names: Arian
+    affiliation: Texas A&M University
+  - family-names: Ovissipour
+    given-names: Reza
+    affiliation: Texas A&M University
+keywords:
+  - cultivated fat
+  - ovine adipose cells
+  - hTERT
+  - RNA-seq
+  - serum-free media
+  - response surface methodology
+  - random forest
+abstract: "R scripts for growth kinetics, FPKM distributions, differential-expression heatmaps and volcano plots, GO and KEGG visualization, and serum-free media modeling and optimization. Source data and several manuscript panels are not included in this code-only archive."
